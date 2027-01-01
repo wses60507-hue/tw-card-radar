@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2027-01-01",
   "cards": [
     {
       "id": "taishin-richart",
@@ -16,12 +16,12 @@
       "rules": [
         {
           "id": "ts-chill",
-          "name": "Chill刷（2026下半年新權益）",
+          "name": "Chill刷（2027上半年 Chill刷 2.0）",
           "rate": 10,
           "tierKey": "taishinAutoPay",
           "tierOffRate": 1.3,
           "bonusCap": null,
-          "condition": "切換「Chill刷」享指定火鍋燒肉、手搖飲、追劇/追星通路 3.3%–10%（含 LINE Pay 綁定）",
+          "condition": "切換「Chill刷」享指定火鍋燒肉、手搖飲、追劇/追星等指定通路最高 10%（活動期間 2027/1/1–2027/3/31）",
           "payments": [
             "實體刷卡",
             "網購線上",
@@ -38,7 +38,23 @@
             "追星",
             "聚餐",
             "餐廳",
-            "美食"
+            "美食",
+            "詹記麻辣火鍋",
+            "萬客什鍋",
+            "海底撈",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "50嵐",
+            "得正",
+            "五桐號",
+            "龜記",
+            "ug tea",
+            "壽司郎",
+            "藏壽司",
+            "weverse",
+            "巴哈姆特",
+            "netflix",
+            "disney+"
           ]
         },
         {
@@ -756,10 +772,10 @@
       "color": "from-amber-500 to-orange-600",
       "rewardType": "現金回饋",
       "baseRate": 1,
-      "validUntil": "2027-02-28",
+      "validUntil": "2027-03-31",
       "officialUrl": "https://event.esunbank.com.tw/credit/ubear/index.html",
       "owned": true,
-      "notes": "免切換、當期帳單直接折抵！活動期間 2026/9/1–2027/2/28，須綁定帳單e化+玉山帳戶自扣。",
+      "notes": "免切換、當期帳單直接折抵！活動期間 2027/1/1–2027/3/31，須綁定帳單e化+玉山帳戶自扣。",
       "rules": [
         {
           "id": "ubear-sub",
@@ -892,19 +908,19 @@
       "color": "from-emerald-500 to-green-600",
       "rewardType": "LINE POINTS",
       "baseRate": 0.5,
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-06-30",
       "officialUrl": "https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html",
       "owned": false,
-      "notes": "需達 DAWAY GO 等級（帳戶自扣）；2026 下半年新戶 LINE Pay 最高 8%，舊戶 2%。",
+      "notes": "需達 DAWAY GO 等級（帳戶自扣）；LINE Pay 國內最高 8%，國外最高 10%（適用至2027/6/30）。",
       "rules": [
         {
           "id": "daway-linepay",
           "name": "LINE Pay 一般消費",
-          "rate": 2,
+          "rate": 8,
           "tierKey": "dawayNewUser",
-          "tierRate": 8,
-          "bonusCap": 300,
-          "condition": "綁定 LINE Pay（舊戶 2% 加碼上限 300 點 / 2026下半年新戶最高 8%）",
+          "tierRate": 10,
+          "bonusCap": null,
+          "condition": "綁定 LINE Pay 且符合 DAWAY GO 等級，國內最高 8% / 國外最高 10%",
           "payments": [
             "LINE Pay"
           ],
@@ -959,7 +975,7 @@
           "name": "海外實體餐廳（登錄）",
           "rate": 10,
           "bonusCap": 1000,
-          "condition": "2026/9/1–12/31 登錄享海外實體餐廳最高 10%（單日上限 300 / 月上限 1,000）",
+          "condition": "登錄享海外實體餐廳最高 10%（單日上限 300 / 月上限 1,000）",
           "payments": [
             "實體刷卡",
             "Apple Pay/Google Pay"
